@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduFuture - Gallery</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .gallery-card {
+            cursor: pointer;
+        }
+        .modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.7);
+            z-index: 1;
+        }
+        .modal-content {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            background-color: white;
+            padding: 20px;
+            border-radius: 10px;
+            width: 80%;
+            max-width: 600px;
+        }
+        .close-button {
+            float: right;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <nav>
+            <a href="#home" class="logo">EduFuture</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="programs.html">Programs</a></li>
+                <li><a href="impact.html">Impact</a></li>
+                <li><a href="resources.html">Resources</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="partnerships.html">Partners</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="mobile-menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+    <section id="gallery" class="gallery-section">
+        <div class="gallery-container">
+            <div class="section-header">
+                <h2>Our Impact Stories</h2>
+                <p>Explore real stories of transformation, innovation, and hope from educational initiatives around the world.</p>
+            </div>
+            
+            <div class="gallery-grid">
+                <div class="gallery-card" tabindex="0" onclick="openModal('digitalLibraries')">
+                    <div class="card-image">📚</div>
+                    <div class="card-content">
+                        <h3>Digital Libraries Initiative</h3>
+                        <p>Bringing thousands of books and educational resources to remote communities through mobile digital libraries and satellite internet connections.</p>
+                        <span class="card-tag">Technology</span>
+                    </div>
+                </div>
+                
+                <div class="gallery-card" tabindex="0" onclick="openModal('teacherTraining')">
+                    <div class="card-image">👩‍🏫</div>
+                    <div class="card-content">
+                        <h3>Teacher Training Programs</h3>
+                        <p>Empowering educators with modern teaching methodologies, classroom management skills, and technology integration techniques.</p>
+                        <span class="card-tag">Professional Development</span>
+                    </div>
+                </div>
+                
+                <div class="gallery-card" tabindex="0" onclick="openModal('globalExchange')">
+                    <div class="card-image">🌍</div>
+                    <div class="card-content">
+                        <h3>Global Classroom Exchange</h3>
+                        <p>Connecting students worldwide through virtual exchanges, fostering cultural understanding and collaborative learning experiences.</p>
+                        <span class="card-tag">Cultural Exchange</span>
+                    </div>
+                </div>
+                
+                <div class="gallery-card" tabindex="0" onclick="openModal('stemLabs')">
+                    <div class="card-image">🔬</div>
+                    <div class="card-content">
+                        <h3>STEM Education Labs</h3>
+                        <p>Mobile science laboratories bringing hands-on experiments and discovery-based learning to underserved schools and communities.</p>
+                        <span class="card-tag">Science & Innovation</span>
+                    </div>
+                </div>
+                
+                <div class="gallery-card" tabindex="0" onclick="openModal('inclusiveSpaces')">
+                    <div class="card-image">♿</div>
+                    <div class="card-content">
+                        <h3>Inclusive Learning Spaces</h3>
+                        <p>Designing accessible educational environments that accommodate diverse learning needs and physical abilities for truly inclusive education.</p>
+                        <span class="card-tag">Accessibility</span>
+                    </div>
+                </div>
+                
+                <div class="gallery-card" tabindex="0" onclick="openModal('innovationHubs')">
+                    <div class="card-image">💡</div>
+                    <div class="card-content">
+                        <h3>Innovation Hubs</h3>
+                        <p>Student-led innovation centers where young minds develop solutions to local challenges while building entrepreneurial and technical skills.</p>
+                        <span class="card-tag">Innovation</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div id="digitalLibraries" class="modal">
+        <div class="modal-content">
+            <span class="close-button" onclick="closeModal('digitalLibraries')">&times;</span>
+            <h2>Digital Libraries Initiative</h2>
+            <p>More detailed information about the Digital Libraries Initiative. This could include specific project locations, the number of resources provided, and testimonials from beneficiaries.</p>
+            <img src="https://cdn.dribbble.com/users/2921285/screenshots/5828162/e-library_4x.jpg" alt="Digital Library" style="width:100%;">
+        </div>
+    </div>
+
+    <div id="teacherTraining" class="modal">
+        <div class="modal-content">
+            <span class="close-button" onclick="closeModal('teacherTraining')">&times;</span>
+            <h2>Teacher Training Programs</h2>
+            <p>In-depth information about the Teacher Training Programs. Details about the curriculum, the number of teachers trained, and the impact on student outcomes.</p>
+            <img src="https://www.marjon.ac.uk/media/2018-website-images-gdpr/courses/teacher-training/2018_Teacher_training_Banner.jpg" alt="Teacher Training" style="width:100%;">
+        </div>
+    </div>
+
+    <div id="globalExchange" class="modal">
+        <div class="modal-content">
+            <span class="close-button" onclick="closeModal('globalExchange')">&times;</span>
+            <h2>Global Classroom Exchange</h2>
+            <p>Further details about the Global Classroom Exchange program. Information on participating countries, the types of exchanges offered, and the benefits for students and educators.</p>
+             <img src="https://image.pbs.org/contentchannels/HzrspnM-show-mezzanine16x9-R1rIUih.jpg?crop=1200x675&format=jpg" alt="Global Exchange" style="width:100%;">
+        </div>
+    </div>
+
+    <div id="stemLabs" class="modal">
+        <div class="modal-content">
+            <span class="close-button" onclick="closeModal('stemLabs')">&times;</span>
+            <h2>STEM Education Labs</h2>
+            <p>Expanded information about the STEM Education Labs initiative. Details on the equipment provided, the types of experiments conducted, and the program's impact on student interest in STEM fields.</p>
+            <img src="https://blog.schoolspecialty.com/wp-content/uploads/2017/04/2021-03-02_Science_Classroom_3.jpg" alt="STEM Labs" style="width:100%;">
+        </div>
+    </div>
+
+    <div id="inclusiveSpaces" class="modal">
+        <div class="modal-content">
+            <span class="close-button" onclick="closeModal('inclusiveSpaces')">&times;</span>
+            <h2>Inclusive Learning Spaces</h2>
+            <p>More comprehensive information about the Inclusive Learning Spaces project. Details on the design principles, the types of accommodations provided, and the impact on students with diverse learning needs.</p>
+            <img src="https://www.teachermagazine.com/assets/images/teacher/_relatedarticles/Settling_into_new_spaces_MAIN_IMAGE.jpg" alt="Inclusive Spaces" style="width:100%;">
+        </div>
+    </div>
+
+    <div id="innovationHubs" class="modal">
+        <div class="modal-content">
+            <span class="close-button" onclick="closeModal('innovationHubs')">&times;</span>
+            <h2>Innovation Hubs</h2>
+            <p>Additional information about the Innovation Hubs initiative. Details on the resources provided, the types of projects undertaken, and the program's impact on student innovation and entrepreneurship.</p>
+            <img src="https://insiderguides.com.au/wp-content/uploads/2021/08/Innovation_Hubs-1024x684.jpg" alt="Innovation Hubs" style="width:100%;">
+        </div>
+    </div>
+
+    <script>
+        function openModal(modalId) {
+            document.getElementById(modalId).style.display = "block";
+        }
+
+        function closeModal(modalId) {
+            document.getElementById(modalId).style.display = "none";
+        }
+
+        // Close modal if clicked outside the content
+        window.onclick = function(event) {
+            if (event.target.classList.contains('modal')) {
+                event.target.style.display = "none";
+            }
+        }
+    </script>
+    <!-- Footer -->
+    <footer id="contact">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Contact Us</h3>
+                <p>📧 info@edufuture.org</p>
+                <p>📞 +1 (555) 123-4567</p>
+                <p>📍 123 Education Ave, Learning City, LC 12345</p>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2024 EduFuture. Committed to SDG 4: Quality Education for All. Together, we're building a more educated world.</p>
+        </div>
+    </footer>
+</body>
+</html>
